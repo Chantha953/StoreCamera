@@ -1,0 +1,58 @@
+@keyframes dynamicColor {
+  0%{
+    text-shadow: 0px 0px 6px white;
+    color : white;
+  }
+  20%{
+    text-shadow: 0px 0px 6px red;
+    color: red;
+  }
+  40%{
+    text-shadow: 0px 0px 6px yellow;
+    color: yellow;
+  }
+  60%{
+    text-shadow: 0px 0px 6px darkturquoise;
+    color: darkturquoise;
+  }
+  80%{
+    text-shadow: 0px 0px 6px pink;
+    color: pink;
+  }
+  100%{
+    text-shadow: 0px 0px 6px white;
+    color: white;
+  }
+}
+@keyframes pulse3D {
+  0%, 100% {
+    text-shadow:
+      1px 1px 0 #ff0080,
+      2px 2px 0 #ff00ff,
+      3px 3px 0 #9900ff;
+  }
+  50% {
+    text-shadow:
+      2px 2px 10px #ff0080,
+      3px 3px 20px #ff00ff,
+      4px 4px 30px #9900ff;
+  }
+}
+@keyframes popUp{
+  from{
+    scale: 0.6;
+    opacity: 0;
+  }
+  to{
+    scale: 1;
+    opacity: 1;
+  }
+}
+@keyframes tranformX {
+  from{
+    transform: translateX(0);
+  }
+  to{
+    transform: translateX(calc(-300px * 9));
+  }
+}
