@@ -12,6 +12,7 @@ import ErrorPage from "./pages/ErrorPage";
 import ContactPage from "./pages/ContactPage";
 import SignInPage from "./auth/SignInPage";
 import SignUpPage from "./auth/SignUpPage";
+import GalleryPage from "./pages/GalleryPage";
 const router = createBrowserRouter([
   {
     path : "/",
@@ -31,8 +32,8 @@ const router = createBrowserRouter([
         element : <AboutPage/>
       },
       {
-        path : "gellery",
-        element : <h1>Gellery Image</h1>
+        path : "gallery",
+        element : <GalleryPage/>
       },
       {
         path : "cart",

@@ -17,7 +17,7 @@ const Header = () => {
         data-aos-duration="1500"
       >
         <div className="logo">
-          <p className="text-white fw-bold fs-3">SONY ✌︎︎</p>
+          <p className="text-white fw-bold fs-3 border px-4 rounded-5" style={{width : "63%",backdropFilter : "blur(20px)"}}>SONY ✌︎︎</p>
         </div>
         <ul className="nav-bar d-flex justify-content-between align-items-center border py-2 px-4 rounded-5">
           <li className="nav-item list-unstyled">
@@ -48,7 +48,7 @@ const Header = () => {
           <li className="nav-item list-unstyled">
             <NavLink
               className={"text-decoration-none text-uppercase text-white"}
-              to={"gellery"}
+              to={"gallery"}
             >
               Gellery<i class="fa-regular fa-images ms-2 fs-6"></i>
             </NavLink>

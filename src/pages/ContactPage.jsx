@@ -10,9 +10,9 @@ const ContactPage = () => {
   const [message, setMessage] = useState("");
   return (
     <div className="container">
-      <div className="contact">
+      <div className="contact border border-2 rounded-5">
         <div
-          className="row align-items-center border border-2 rounded-5 controlInput px-4"
+          className="row align-items-center controlInput px-4"
           data-aos="flip-down"
           data-aos-easing="ease-out-cubic"
           data-aos-duration="1000"
@@ -98,10 +98,16 @@ const ContactPage = () => {
               <div className="d-flex justify-content-between align-items-center mt-3">
                 <div className="text-white ">
                   <p>Follow our social media</p>
-                  <div style={{transform : "translate(-16px,-14px)"}}>
-                    <button className="btn text-white"><i class="p-2 border rounded-circle bg-white fs-5 text-primary fa-brands fa-facebook"></i></button>
-                    <button className="btn text-white"><i class="p-2 border rounded-circle bg-black fs-5 fa-brands fa-tiktok"></i></button>
-                    <button className="btn text-white"><i class="p-2 border rounded-circle bg-primary fs-5 fa-brands fa-telegram"></i></button>
+                  <div style={{ transform: "translate(-16px,-14px)" }}>
+                    <button className="btn text-white">
+                      <i class="p-2 border rounded-circle bg-white fs-5 text-primary fa-brands fa-facebook"></i>
+                    </button>
+                    <button className="btn text-white">
+                      <i class="p-2 border rounded-circle bg-black fs-5 fa-brands fa-tiktok"></i>
+                    </button>
+                    <button className="btn text-white">
+                      <i class="p-2 border rounded-circle bg-primary fs-5 fa-brands fa-telegram"></i>
+                    </button>
                   </div>
                 </div>
                 <div className="text-end mb-3">

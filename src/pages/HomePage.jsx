@@ -40,14 +40,8 @@ const HomePage = () => {
               time.
             </p>
             <div>
-              <button className="btn btnAdd text-white border-0 mt-3 px-4 py-2">
-                Add to cart
-              </button>
-              <button
-                className="btn bg-transparent text-white border border-light mt-3 ms-3 px-4 py-2"
-                style={{ cursor: "default" }}
-              >
-                Total price : <span className="fw-bolder">$2.000</span>{" "}
+              <button className="btn btnAdd text-white text-uppercase border-0 mt-3 px-4 py-2 fw-bold">
+                Shop now
               </button>
             </div>
           </div>
@@ -76,16 +70,16 @@ const HomePage = () => {
               high-quality cameras and lenses.
             </p>
             <div className="row">
-              <div className="col-12 col-md-3" data-aos="flip-right">
+              <div className="col-12 col-sm-6 col-md-4 col-lg-3" data-aos="flip-right">
                 <img src={Award2023} className="w-100 imgAboutSony" alt="" />
               </div>
-              <div className="col-12 col-md-3" data-aos="flip-right">
+              <div className="col-12 col-sm-6 col-md-4 col-lg-3" data-aos="flip-right">
                 <img src={Award2021} className="w-100 imgAboutSony" alt="" />
               </div>
-              <div className="col-12 col-md-3" data-aos="flip-right">
+              <div className="col-12 col-sm-6 col-md-4 col-lg-3" data-aos="flip-right">
                 <img src={Award2022} className="w-100 imgAboutSony" alt="" />
               </div>
-              <div className="col-12 col-md-3" data-aos="flip-right">
+              <div className="col-12 col-sm-6 col-md-4 col-lg-3" data-aos="flip-right">
                 <img src={Award2024} className="w-100 imgAboutSony" alt="" />
               </div>
             </div>
@@ -97,7 +91,7 @@ const HomePage = () => {
           <h1 className="text-center text-white fw-bold">Products</h1>
           <div className="row">
             <div
-              className="col-12 col-md-3 text-white p-4"
+              className="col-12 col-sm-6 col-md-4 col-lg-3 text-white p-4"
               data-aos="zoom-in-up"
             >
               <div className="border p-4 rounded-5 cardProduct position-relative">
@@ -129,7 +123,7 @@ const HomePage = () => {
               </div>
             </div>
             <div
-              className="col-12 col-md-3 text-white p-4"
+              className="col-12 col-sm-6 col-md-4 col-lg-3 text-white p-4"
               data-aos="zoom-in-up"
             >
               <div className="border p-4 rounded-5 cardProduct position-relative">
@@ -161,7 +155,7 @@ const HomePage = () => {
               </div>
             </div>
             <div
-              className="col-12 col-md-3 text-white p-4"
+              className="col-12 col-sm-6 col-md-4 col-lg-3 text-white p-4"
               data-aos="zoom-in-up"
             >
               <div className="border p-4 rounded-5 cardProduct position-relative">
@@ -193,7 +187,7 @@ const HomePage = () => {
               </div>
             </div>
             <div
-              className="col-12 col-md-3 text-white p-4"
+              className="col-12 col-sm-6 col-md-4 col-lg-3 text-white p-4"
               data-aos="zoom-in-up"
             >
               <div className="border p-4 rounded-5 cardProduct position-relative">
@@ -225,7 +219,7 @@ const HomePage = () => {
               </div>
             </div>
             <div
-              className="col-12 col-md-3 text-white p-4"
+              className="col-12 col-sm-6 col-md-4 col-lg-3 text-white p-4"
               data-aos="zoom-in-up"
             >
               <div className="border p-4 rounded-5 cardProduct position-relative">
@@ -257,7 +251,7 @@ const HomePage = () => {
               </div>
             </div>
             <div
-              className="col-12 col-md-3 text-white p-4"
+              className="col-12 col-sm-6 col-md-4 col-lg-3 text-white p-4"
               data-aos="zoom-in-up"
             >
               <div className="border p-4 rounded-5 cardProduct position-relative">
@@ -289,7 +283,7 @@ const HomePage = () => {
               </div>
             </div>
             <div
-              className="col-12 col-md-3 text-white p-4"
+              className="col-12 col-sm-6 col-md-4 col-lg-3 text-white p-4"
               data-aos="zoom-in-up"
             >
               <div className="border p-4 rounded-5 cardProduct position-relative">
@@ -321,7 +315,7 @@ const HomePage = () => {
               </div>
             </div>
             <div
-              className="col-12 col-md-3 text-white p-4"
+              className="col-12 col-sm-6 col-md-4 col-lg-3 text-white p-4"
               data-aos="zoom-in-up"
             >
               <div className="border p-4 rounded-5 cardProduct position-relative">
@@ -355,7 +349,7 @@ const HomePage = () => {
           </div>
           <div className="text-center mt-4">
             <button
-              className="border-0 py-1 px-4 fw-medium rounded-5 bg-primary text-white btnViewAll"
+              className="border py-1 px-4 fw-medium rounded-5 bg-transparent text-white btnViewAll"
               onClick={() => navigate("/product")}
             >
               View All <i class="fa-solid fa-arrow-right ms-2"></i>
@@ -388,26 +382,31 @@ const HomePage = () => {
           <div className="feedback text-white text-center">
             <h1>Why Customer Love Sony</h1>
             <p className="text-white-50 fs-5">See why our customers rate us.</p>
-            <div
-              className="btnFeedback d-flex justify-content-between align-items-center m-auto"
-              style={{ width: "1000px" }}
-            >
-              <p className="w-50 p-2 ms-3 border fw-medium rounded subBtnFeedback">
-                Price
-              </p>
-              <p className="w-50 p-2 ms-3 border fw-medium rounded subBtnFeedback">
-                Quality
-              </p>
-              <p className="w-50 p-2 ms-3 border fw-medium rounded subBtnFeedback">
-                Installation
-              </p>
-              <p className="w-50 p-2 ms-3 border fw-medium rounded subBtnFeedback">
-                Customer Service
-              </p>
+            <div className="btnFeedback row align-items-center m-auto">
+              <div className="col-12 col-sm-6 col-md-4 col-lg-3">
+                <p className="p-2 ms-3 border fw-medium rounded subBtnFeedback">
+                  Price
+                </p>
+              </div>
+              <div className="col-12 col-sm-6 col-md-4 col-lg-3">
+                <p className="p-2 ms-3 border fw-medium rounded subBtnFeedback">
+                  Quality
+                </p>
+              </div>
+              <div className="col-12 col-sm-6 col-md-4 col-lg-3">
+                <p className="p-2 ms-3 border fw-medium rounded subBtnFeedback">
+                  Installation
+                </p>
+              </div>
+              <div className="col-12 col-sm-6 col-md-4 col-lg-3">
+                <p className="p-2 ms-3 border fw-medium rounded subBtnFeedback">
+                  Customer Service
+                </p>
+              </div>
             </div>
             <div className="row text-white mt-3">
               <div
-                className="col-12 col-md-3 mb-4"
+                className="col-12 col-sm-6 col-md-4 col-lg-3 mb-4"
                 data-aos="flip-left"
                 data-aos-easing="ease-out-cubic"
                 data-aos-duration="800"
@@ -448,7 +447,7 @@ const HomePage = () => {
               </div>
 
               <div
-                className="col-12 col-md-3 mb-4"
+                className="col-12 col-sm-6 col-md-4 col-lg-3 mb-4"
                 data-aos="flip-left"
                 data-aos-easing="ease-out-cubic"
                 data-aos-duration="1200"
@@ -486,7 +485,7 @@ const HomePage = () => {
               </div>
 
               <div
-                className="col-12 col-md-3 mb-4"
+                className="col-12 col-sm-6 col-md-4 col-lg-3 mb-4"
                 data-aos="flip-left"
                 data-aos-easing="ease-out-cubic"
                 data-aos-duration="1600"
@@ -524,12 +523,12 @@ const HomePage = () => {
               </div>
 
               <div
-                className="col-12 col-md-3 mb-4"
+                className="col-12 col-sm-6 col-md-4 col-lg-3 mb-4"
                 data-aos="flip-left"
                 data-aos-easing="ease-out-cubic"
                 data-aos-duration="2000"
               >
-                <div className="border p-4 rounded-4 shadow-sm bg-transparent cardFeedback">
+                <div className="border p-4 rounded-4 shadow-sm bg-transparent h-100 cardFeedback">
                   <div className="text-start text-warning mb-2">
                     <i class="fa-solid fa-star me-2"></i>
                     <i class="fa-solid fa-star me-2"></i>
